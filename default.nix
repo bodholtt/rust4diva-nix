@@ -8,6 +8,7 @@
   libarchive,
   openssl,
   fontconfig,
+  zstd,
   libxkbcommon,
   wayland,
   libGL,
@@ -55,6 +56,7 @@ rustPlatform.buildRustPackage rec {
     libarchive
     openssl
     fontconfig
+    zstd
   ]
   ++ runtimeLibs;
 
